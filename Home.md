@@ -1,3 +1,4 @@
+![](https://github.com/DarkTerraYT/CustomizableTower/blob/master/Banner.png)
 Welcome to the CustomizableTower wiki!
 
 Pages:
