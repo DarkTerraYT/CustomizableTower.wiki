@@ -1,4 +1,5 @@
 Welcome to the CustomizableTower wiki!
 
 Pages:
-How 
+Changing graphics in the mod
+
